@@ -1,0 +1,14 @@
+:root { --fg:#1b1b1f; --bg:#f6f6f8; --card:#fff; --accent:#0b6b4b; --muted:#6a6a73; --danger:#b3261e; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: system-ui, "Segoe UI", Tahoma, "Noto Naskh Arabic", sans-serif; background: var(--bg); color: var(--fg); line-height: 1.7; }
+main { max-width: 480px; margin: 0 auto; padding: 16px; display: grid; gap: 12px; }   /* one column, built for 360px phones */
+h1 { font-size: 1.4rem; margin: 8px 0; }
+.card { background: var(--card); border-radius: 12px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.muted { color: var(--muted); font-size: .9rem; }
+.error { color: var(--danger); }
+button, .btn, input, select { font: inherit; min-height: 44px; width: 100%; border-radius: 10px; border: 1px solid #c9c9d1; padding: 8px 12px; }
+button, .btn { background: var(--accent); color: #fff; border: 0; cursor: pointer; text-align: center; text-decoration: none; display: block; }
+button:disabled { opacity: .6; }
+label { display: grid; gap: 4px; }
+form { display: grid; gap: 12px; }
